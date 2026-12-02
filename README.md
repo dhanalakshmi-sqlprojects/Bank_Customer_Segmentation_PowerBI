@@ -1,18 +1,18 @@
  Bank Customer Segmentation – Power BI Dashboard
 
-## Project Overview
+# Project Overview
 This project focuses on analyzing bank customer data using Microsoft Power BI to understand customer demographics, transaction behaviour, customer segmentation, and profitability insights.
 
-## Tools & Technologies
+# Tools & Technologies
 - Microsoft Power BI
 - Power Query
 - DAX
 - Data Cleaning and Transformation
 - Data Visualization
 
-## Dashboard Pages
+# Dashboard Pages
 
-### 1. Customer Demographics Analysis
+#1. Customer Demographics Analysis
 Analyzes customer distribution based on age groups, gender, and locations.
 
 ### 2. Transactional Behaviour Analysis
